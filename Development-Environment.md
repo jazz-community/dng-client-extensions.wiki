@@ -4,7 +4,7 @@ Please install the following tools
 - **Git Client** - https://git-scm.com/downloads
 - **Visual Studio Code** - https://code.visualstudio.com/ - our IDE
 
-# Configure Visual Studio Code for JavaScript Development
+# Configure VS Code for JavaScript Development
 In VS Code install the following extensions
 - **jshint** - a JavaScript syntax checker.
 - **npm** - package management support.
