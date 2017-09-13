@@ -17,6 +17,6 @@ For references, tutorials, ideas, ... see
 * You should have an understanding about the anatomy of social gadgets.
 
 ## Setup and configure Development Environment
-More comfortable and efficient than Notepad, is the usage of an development environment with syntax checker and IntelliSense. See [Development Environment]() for more details to setup and configure.
+More comfortable and efficient than Notepad, is the usage of an development environment with syntax checker and IntelliSense. See [Development Environment](Development-Environment) for more details to setup and configure.
 
 
