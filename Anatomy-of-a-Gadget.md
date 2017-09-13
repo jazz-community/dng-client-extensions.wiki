@@ -47,3 +47,18 @@ An extension starts with an XML file that acts as an "envelope". This XML file w
   ```HTML
   <script src="//code.jquery.com/jquery-2.1.3.min.js"></script>
   ```
+
+# Folder structure and files
+Create new extension by copying the template folder and …
+* adjust the name the copied folder to your extension name
+* rename all items (use **same name** for xml file, images, css file, script file) according your extension name.
+  Replace images and icons
+  _icon = 16 x 16
+  _pre = 280 x 170
+  _thumb = 200 x 95
+* In the xml file adjust the references to the renamed css and javascript file.
+
+Now you are ready to
+* define visual output (xml, css)
+* implement functionality (javascript)
+* test/debug the gadget
