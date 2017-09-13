@@ -28,11 +28,22 @@ An extension starts with an XML file that acts as an "envelope". This XML file w
 </Content>
 </Module>
 ```
-NOTES:
-* Feature must be declared “Optional”, otherwise you get an error in **ccm** or **qm**, because these applications do not know/provide this rm.api  
-`<Optional feature="com.ibm.rdm.rm.api"/>`
-* Web content is included as Data block  
-```HTML
-<![CDATA[
-]]>
-```
+## Notes
+* Feature must be declared **Optional**, otherwise you get an error in **ccm** or **qm**, because these applications do not know/provide this rm.api
+  ```HTML
+  <Optional feature="com.ibm.rdm.rm.api"/>
+  ```
+
+* Web content is included as **data block**
+  ```HTML
+  <![CDATA[
+  ... content ...
+  ]]>
+  ```
+
+* **References to script libraries** (if needed) might refer external CDN (content delivery network), or you download such libraries and put it on your local web server. It is recommended
+  * to refer the minified versions,
+  * that all widgets use/load same version.
+  ```HTML
+  <script src="//code.jquery.com/jquery-2.1.3.min.js"></script>
+  ```
