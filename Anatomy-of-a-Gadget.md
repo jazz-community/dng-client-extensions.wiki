@@ -52,7 +52,7 @@ An extension starts with an XML file that acts as an "envelope". This XML file w
 Create new extension by copying the template folder and …
 * adjust the name the copied folder to your extension name
 * rename all items (use **same name** for xml file, images, css file, script file) according your extension name.  
-  Replace images and icons
+  Replace images and icons (only relevant for DNG WidgetCatalog)
   - _icon = 16 x 16
   - _pre = 280 x 170
   - _thumb = 200 x 95
