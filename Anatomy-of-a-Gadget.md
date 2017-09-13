@@ -57,9 +57,10 @@ Create new extension by copying the template folder and …
   - _pre = 280 x 170
   - _thumb = 200 x 95
 * In the xml file adjust the references to the renamed css and javascript file.
+
 ![Extension structure and files](https://github.com/jazz-community/dng-client-extensions/blob/master/Documents/extension-files.png)
 
-Now you are ready to
+**Now you are ready to**
 * define visual output (xml, css)
 * implement functionality (javascript)
 * test/debug the gadget
