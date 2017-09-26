@@ -12,9 +12,12 @@ The catalog is a xml file. Each widget has a catalog entry. Paths in catalog fil
 ![Catalog entry](https://github.com/jazz-community/dng-client-extensions/blob/master/Documents/extension-catalogentry.png)
 
 # Presentation of widget catalog
-When you click "Add Widget" in DNG, the catalog is presented to the user for selection.<br/>
+When you click "Add Widget" in DNG, the catalog is presented to the users for selection.<br/>
 ![Widget catalog entry](https://github.com/jazz-community/dng-client-extensions/blob/master/Documents/extension-widgetcatalog.png)
 
-**Note**<br/>
-You can also load a widget, which is not part of the catalog, as long you know the path to the widget definition (xml file). A widget might become general available only after a certain test period.<br/>
+# Load external widgets (OpenSocial Gadget)
+You can also load a widget, which is not part of the catalog, as long you know the path to the widget definition (xml file).
+This way you might test a widget before it will become visible to all users through the catalog.<br/>
 ![Add social gadget](https://github.com/jazz-community/dng-client-extensions/blob/master/Documents/extension-add-socialgadget.png)
+
+See also links to the provided widgets on the [Readme](http://jazz-community.org/dng-client-extensions) page.
